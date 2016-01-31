@@ -70,7 +70,7 @@ dedicada en el proyecto
             <td width="20%;">monardo12</td>
         </tr>
         <tr>
-            <td colspan="2">Líder de desarrollo de activos</td>
+            <td colspan="2">Líder de Activos</td>
         </tr>
         <tr>
             <td colspan="2">Liderar la construcción (diseño e implementación) de
@@ -98,7 +98,7 @@ actividades</td>
             <td width="20%;">joserivera1990</td>
         </tr>
         <tr>
-            <td colspan="2">Líder del desarrollo del producto</td>
+            <td colspan="2">Líder del Producto</td>
         </tr>
         <tr>
             <td colspan="2">Liderar el proceso de definición, configuración y derivación
