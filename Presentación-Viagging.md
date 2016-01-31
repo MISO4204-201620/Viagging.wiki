@@ -9,6 +9,8 @@ by Orange
 
 <strong>Líder de la Arquitectura:</strong> Karen Vega Riaño
 
+ [[Images/9483_10205836747373446_340282927680015957_n.jpg]]
+
 Liderar y guiar el grupo en la definición, diseño, desarrollo de la arquitectura de la línea de producto. Liderar la verificación y validación de los requerimientos de variabilidad de la línea contra la arquitectura. Guiar y facilitar la construcción de las vistas estructurales de la arquitectura y su relación con el modelo de variabilidad.
 
 Sus metas son:
