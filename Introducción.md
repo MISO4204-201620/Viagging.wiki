@@ -10,7 +10,7 @@
         <tr>
             <td width="25%" rowspan="3"><img heihgt="280px" width="207px" src="https://raw.githubusercontent.com/wiki/MISO4204-201620/Viagging/Images/Yadiana.JPG"></td>
             <td width="60%"><strong>Yadiana Laitón</strong></td>
-            <td width="15%">yadianalaiton</td>
+            <td width="15%"><a href="https://github.com/yadianalaiton">yadianalaiton</a></td>
         </tr>
         <tr>
             <td colspan="2">Líder del grupo</td>
@@ -36,7 +36,7 @@
         <tr>
             <td rowspan="3" width="25%"><img src="https://raw.githubusercontent.com/wiki/MISO4204-201620/Viagging/Images/9483_10205836747373446_340282927680015957_n.jpg"></td>
             <td width="60%"><strong>Karen Vega Riaño</strong></td>
-            <td width="15%">karenvega</td>
+            <td width="15%"><a href="https://github.com/karenvega">karenvega</a></td>
         </tr>
         <tr>
             <td colspan="2">Líder de Arquitectura</td>
@@ -62,7 +62,7 @@
         <tr>
             <td rowspan="3" width="25%"><img src="https://raw.githubusercontent.com/wiki/MISO4204-201620/Viagging/Images/Carlos.PNG"></td>
             <td width="60%"><strong>Carlos Fernando Ruiz</strong></td>
-            <td width="15%">monardo12</td>
+            <td width="15%"><a href="https://github.com/monardo12">monardo12</a></td>
         </tr>
         <tr>
             <td colspan="2">Líder de Activos</td>
@@ -87,7 +87,7 @@
         <tr>
             <td rowspan="3" width="25%">Img</td>
             <td width="60%;"><strong>Jose Armando Rivera</strong></td>
-            <td width="15%;">joserivera1990</td>
+            <td width="15%;"><a href="https://github.com/joserivera1990">joserivera1990</a></td>
         </tr>
         <tr>
             <td colspan="2">Líder de Productos</td>
