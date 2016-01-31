@@ -2,6 +2,8 @@
 
 <div>[[Images/LOGO.png]]</div>
 
+<strong>Equipo de Trabajo:</strong>
+
 <table width="100%" border="1">
     <tbody>  
         <tr>
