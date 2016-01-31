@@ -60,7 +60,7 @@
 <table width="100%" border="1">
     <tbody>  
         <tr>
-            <td rowspan="3" width="30%;">Img</td>
+            <td rowspan="3" width="30%;">[[Images/Carlos.PNG]]</td>
             <td width="50%;"><strong>Carlos Fernando Ruiz</strong></td>
             <td width="20%;">monardo12</td>
         </tr>
