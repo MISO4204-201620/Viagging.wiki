@@ -109,8 +109,6 @@ de nuevos activos.
     </tbody>
 </table>
 
-<strong>FAMILIA DE PRODUCTOS</strong> 
-
 <strong>METODOLOGÍA DE DESARROLLO</strong>
 
 Se trabajará con metodología ágil de tipo scrum con sprints cada 2 semanas
