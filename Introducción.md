@@ -8,7 +8,7 @@
 <table width="100%" border="1">
     <tbody>  
         <tr>
-            <td width="30%;" rowspan="3" width="30%;">Img</td>
+            <td width="30%;" rowspan="3" width="30%;">[[Images/Yadiana.JPG]]</td>
             <td width="50%;"><strong>Yadiana Laitón</strong></td>
             <td width="20%;">yadianalaiton</td>
         </tr>
