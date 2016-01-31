@@ -21,11 +21,11 @@
 <br>
 <strong>Responsabilidades</strong>
 <br>
-* Ser facilitador efectivo en las reuniones de grupo del proyecto.
+1. Ser facilitador efectivo en las reuniones de grupo del proyecto.
 <br>
-* Liderar la planeación y ejecución para asegurar cumplimiento de objetivos y alineación del proyecto.
+2. Liderar la planeación y ejecución para asegurar cumplimiento de objetivos y alineación del proyecto.
 <br>
-* Gestionar roadmap de  implementación dentro del cronograma establecido
+3. Gestionar roadmap de  implementación dentro del cronograma establecido
             </td>
         </tr>
     </tbody>
