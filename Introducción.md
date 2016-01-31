@@ -98,7 +98,7 @@ actividades</td>
             <td width="20%;">joserivera1990</td>
         </tr>
         <tr>
-            <td colspan="2">Líder del Producto</td>
+            <td colspan="2">Líder de Productos</td>
         </tr>
         <tr>
             <td colspan="2">Liderar el proceso de definición, configuración y derivación
