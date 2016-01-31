@@ -114,4 +114,4 @@ Se trabajará con metodología ágil de tipo scrum con sprints cada 2 semanas
 
 <strong>Calendario de Actividades</strong>
 
-<img heihgt="317px" width="754px" src="https://raw.githubusercontent.com/wiki/MISO4204-201620/Viagging/Images/CronogramaActividades.png">
+<img style="display:none" heihgt="317px" width="754px" src="https://raw.githubusercontent.com/wiki/MISO4204-201620/Viagging/Images/CronogramaActividades.png">
