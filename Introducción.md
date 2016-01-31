@@ -16,20 +16,17 @@
             <td colspan="2">Líder del grupo</td>
         </tr>
         <tr>
-            <td colspan="2">Conducir el grupo y se asegura de que todos los integrantes reportan sus
-datos de actividades en el sitio web y terminan su trabajo como se planeó.
-Dar soporte y guía al grupo en la tareas de planeación y seguimiento del
-proyecto. Asegurar que todos tienen una visión clara de los objetivos del
-proyecto y de la importancia de la partición de cada uno en las distintas
-actividades. Liderar la definición del alcance de la línea.
-Sus metas son:
-1. Construir y mantener un equipo efectivo (eficiente y feliz)
-2. Motivar los miembros del equipo para que trabajen de manera entusiasta y
-dedicada en el proyecto
-3. Resolver los conflictos del grupo
-4. Mantener informado al instructor sobre el progreso en el proyecto
-5. Ser un facilitador efectivo en las reuniones de grupo del proyecto
-6. Liderar la planeación y el seguimiento del proyecto </td>
+            <td colspan="2">
+            Ingeniera de Sistemas de la Universidad Industrial de Santander, con experiencia de 2 años en análisis, diseño, desarrollo e implementación de aplicaciones web, bajo el lenguaje de modelado de software UML y el entorno de desarrollo de programación JAVA, usando JSP, JavaScript, jQuery, AJAX, JSON, Underscore, CSS, HTML y SQL. Adicionalmente, 1 año y dos meses de experiencia en plataformas de gestión de procesos como IBM Business Process Management 8.5, IBM Integration Designer 8.5 e IBM Operational Decision Management 8.5.
+<br>
+<strong>Responsabilidades</strong>
+<br>
+* Ser facilitador efectivo en las reuniones de grupo del proyecto.
+<br>
+* Liderar la planeación y ejecución para asegurar cumplimiento de objetivos y alineación del proyecto.
+<br>
+* Gestionar roadmap de  implementación dentro del cronograma establecido
+            </td>
         </tr>
     </tbody>
 </table>
@@ -48,7 +45,7 @@ dedicada en el proyecto
             <td colspan="2">
             Liderar y guiar el grupo en la definición, diseño, desarrollo de la arquitectura de la línea de producto.    Liderar la verificación y validación de los requerimientos de variabilidad de la línea contra la arquitectura. Guiar y facilitar la construcción de las vistas estructurales de la arquitectura y su relación con el modelo de variabilidad.
            <br>
-           <strong>Responsabilidades:</strong>
+           <strong>Responsabilidades</strong>
            <br>
            1. Producir una arquitectura de la línea de calidad superior que
              corresponda con el alcance definido y que tenga en cuenta no solo los requerimientos funcionales sino los     atributos de calidad del producto
