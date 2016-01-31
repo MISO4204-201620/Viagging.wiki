@@ -9,7 +9,7 @@
     <tbody>  
         <tr>
             <td width="25%" rowspan="3"><img heihgt="280px" width="207px" src="https://raw.githubusercontent.com/wiki/MISO4204-201620/Viagging/Images/Yadiana.JPG"></td>
-            <td width="60%"><strong>Yadiana Laitón</strong></td>
+            <td width="60%"><strong>Yadiana Laitón Zárate</strong></td>
             <td width="15%"><a href="https://github.com/yadianalaiton">yadianalaiton</a></td>
         </tr>
         <tr>
