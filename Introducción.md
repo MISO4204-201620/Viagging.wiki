@@ -11,8 +11,8 @@
     <tbody>  
         <tr>
             <td width="30%;" rowspan="3" width="30%;">Img</td>
-            <td width="60%;"><strong>Yadiana Laitón</strong></td>
-            <td width="10%;">yadianalaiton</td>
+            <td width="50%;"><strong>Yadiana Laitón</strong></td>
+            <td width="20%;">yadianalaiton</td>
         </tr>
         <tr>
             <td colspan="2">Líder del grupo</td>
@@ -40,8 +40,8 @@ dedicada en el proyecto
     <tbody width="70%">  
         <tr width="80%;">
             <td rowspan="3" width="30%;">[[Images/9483_10205836747373446_340282927680015957_n.jpg]]</td>
-            <td width="60%;"><strong>Karen Vega Riaño</strong></td>
-            <td width="10%;">karenvega</td>
+            <td width="50%;"><strong>Karen Vega Riaño</strong></td>
+            <td width="20%;">karenvega</td>
         </tr>
         <tr>
             <td colspan="2">Líder de Arquitectura</td>
@@ -66,8 +66,8 @@ dedicada en el proyecto
     <tbody>  
         <tr>
             <td rowspan="3" width="30%;">Img</td>
-            <td><strong>Carlos Fernando Ruiz</strong></td>
-            <td>monardo12</td>
+            <td width="50%;"><strong>Carlos Fernando Ruiz</strong></td>
+            <td width="20%;">monardo12</td>
         </tr>
         <tr>
             <td colspan="2">Líder de desarrollo de activos</td>
@@ -94,8 +94,8 @@ actividades</td>
     <tbody>  
         <tr>
             <td rowspan="3" width="30%;">Img</td>
-            <td><strong>Jose Armando Rivera</strong></td>
-            <td>joserivera1990</td>
+            <td width="50%;"><strong>Jose Armando Rivera</strong></td>
+            <td width="20%;">joserivera1990</td>
         </tr>
         <tr>
             <td colspan="2">Líder del desarrollo del producto</td>
