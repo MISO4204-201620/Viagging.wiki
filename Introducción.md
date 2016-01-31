@@ -8,7 +8,7 @@
 <table width="100%" border="1">
     <tbody>  
         <tr>
-            <td width="30%;" rowspan="3" width="30%;">Img</td>
+            <td width="30%;" rowspan="3" width="30%;">[[Images/Yadiana.JPG]]</td>
             <td width="50%;"><strong>Yadiana Laitón</strong></td>
             <td width="20%;">yadianalaiton</td>
         </tr>
@@ -16,20 +16,17 @@
             <td colspan="2">Líder del grupo</td>
         </tr>
         <tr>
-            <td colspan="2">Conducir el grupo y se asegura de que todos los integrantes reportan sus
-datos de actividades en el sitio web y terminan su trabajo como se planeó.
-Dar soporte y guía al grupo en la tareas de planeación y seguimiento del
-proyecto. Asegurar que todos tienen una visión clara de los objetivos del
-proyecto y de la importancia de la partición de cada uno en las distintas
-actividades. Liderar la definición del alcance de la línea.
-Sus metas son:
-1. Construir y mantener un equipo efectivo (eficiente y feliz)
-2. Motivar los miembros del equipo para que trabajen de manera entusiasta y
-dedicada en el proyecto
-3. Resolver los conflictos del grupo
-4. Mantener informado al instructor sobre el progreso en el proyecto
-5. Ser un facilitador efectivo en las reuniones de grupo del proyecto
-6. Liderar la planeación y el seguimiento del proyecto </td>
+            <td colspan="2">
+            Ingeniera de Sistemas de la Universidad Industrial de Santander, con experiencia en análisis, diseño, desarrollo e implementación de aplicaciones web, bajo el lenguaje de modelado de software UML y el entorno de desarrollo de programación JAVA. Adicionalmente, experiencia en plataformas de gestión de procesos como IBM Business Process Management 8.5, IBM Integration Designer 8.5 e IBM Operational Decision Management 8.5.
+<br>
+<strong>Responsabilidades</strong>
+<br>
+1. Ser facilitador efectivo en las reuniones de grupo del proyecto.
+<br>
+2. Liderar la planeación y ejecución para asegurar cumplimiento de objetivos y alineación del proyecto.
+<br>
+3. Gestionar roadmap de  implementación dentro del cronograma establecido
+            </td>
         </tr>
     </tbody>
 </table>
@@ -48,7 +45,7 @@ dedicada en el proyecto
             <td colspan="2">
             Liderar y guiar el grupo en la definición, diseño, desarrollo de la arquitectura de la línea de producto.    Liderar la verificación y validación de los requerimientos de variabilidad de la línea contra la arquitectura. Guiar y facilitar la construcción de las vistas estructurales de la arquitectura y su relación con el modelo de variabilidad.
            <br>
-           <strong>Responsabilidades:</strong>
+           <strong>Responsabilidades</strong>
            <br>
            1. Producir una arquitectura de la línea de calidad superior que
              corresponda con el alcance definido y que tenga en cuenta no solo los requerimientos funcionales sino los     atributos de calidad del producto
@@ -63,7 +60,7 @@ dedicada en el proyecto
 <table width="100%" border="1">
     <tbody>  
         <tr>
-            <td rowspan="3" width="30%;">Img</td>
+            <td rowspan="3" width="30%;">[[Images/Carlos.PNG]]</td>
             <td width="50%;"><strong>Carlos Fernando Ruiz</strong></td>
             <td width="20%;">monardo12</td>
         </tr>
@@ -71,19 +68,16 @@ dedicada en el proyecto
             <td colspan="2">Líder de Activos</td>
         </tr>
         <tr>
-            <td colspan="2">Liderar la construcción (diseño e implementación) de
-los artefactos de la línea en la ingeniería del dominio.
+            <td colspan="2"> Ingeniero de Sistemas con gran capacidad para trabajar en equipo, conocimientos plenos en distintas plataformas de programación tales como JAVA y C#, con experiencia en el desarrollo de aplicaciones Web en JSP, ASP y PHP y aplicaciones para dispositivos móviles en la plataforma Android.
 <br>
-<strong>Sus metas son</strong>:
+<strong>Responsabilidades</strong>
 <br>
-1. Velar por la calidad de los activos de la línea
+1, Liderar la construcción de los artefactos de la línea en la ingeniería del dominio.
 <br>
-2. Definir los esquemas de pruebas de los activos
-individuales
+2. Velar por la calidad de los activos de la línea
 <br>
-3. Utilizar las habilidades y capacidades de los
-integrantes del grupo en la participación de estas
-actividades</td>
+3. Definir los esquemas de pruebas de los activos individuales
+</td>
         </tr>
     </tbody>
 </table>
@@ -114,7 +108,11 @@ de nuevos activos.
         </tr>
     </tbody>
 </table>
- 
-<strong>Metodología: </strong>SCRUM
 
-<strong>Calendario de actividades: </strong>
+<strong>FAMILIA DE PRODUCTOS</strong> 
+
+<strong>METODOLOGÍA DE DESARROLLO</strong>
+
+Se trabajará con metodología ágil de tipo scrum con sprints cada 2 semanas
+
+<strong>CALENDARIO DE ACTIVIDADES</strong>
