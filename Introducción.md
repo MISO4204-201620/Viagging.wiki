@@ -10,9 +10,9 @@
 <table width="90%" border="1">
     <tbody>  
         <tr>
-            <td rowspan="3" width="30%;">Img</td>
-            <td><strong>Yadiana Laitón</strong></td>
-            <td>yadianalaiton</td>
+            <td width="30%;" rowspan="3" width="30%;">Img</td>
+            <td width="60%;"><strong>Yadiana Laitón</strong></td>
+            <td width="10%;">yadianalaiton</td>
         </tr>
         <tr>
             <td colspan="2">Líder del grupo</td>
