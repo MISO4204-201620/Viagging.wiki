@@ -8,9 +8,9 @@
 <table width="100%" border="1">
     <tbody>  
         <tr>
-            <td width="20%" rowspan="3"><img height ="150px" width = "130px" src="https://raw.githubusercontent.com/wiki/MISO4204-201620/Viagging/Images/Yadiana.JPG"></td>
+            <td width="25%" rowspan="3"><img height ="150px" width = "130px" src="https://raw.githubusercontent.com/wiki/MISO4204-201620/Viagging/Images/Yadiana.JPG"></td>
             <td width="60%"><strong>Yadiana Laitón</strong></td>
-            <td width="20%">yadianalaiton</td>
+            <td width="15%">yadianalaiton</td>
         </tr>
         <tr>
             <td colspan="2">Líder del grupo</td>
@@ -34,9 +34,9 @@
 <table width="100%" border="1">
     <tbody>  
         <tr>
-            <td rowspan="3" width="20%"><img height ="150px" width = "130px" src="https://raw.githubusercontent.com/wiki/MISO4204-201620/Viagging/Images/9483_10205836747373446_340282927680015957_n.jpg"></td>
+            <td rowspan="3" width="25%"><img height ="150px" width = "130px" src="https://raw.githubusercontent.com/wiki/MISO4204-201620/Viagging/Images/9483_10205836747373446_340282927680015957_n.jpg"></td>
             <td width="60%"><strong>Karen Vega Riaño</strong></td>
-            <td width="20%">karenvega</td>
+            <td width="15%">karenvega</td>
         </tr>
         <tr>
             <td colspan="2">Líder de Arquitectura</td>
@@ -60,9 +60,9 @@
 <table width="100%" border="1">
     <tbody>  
         <tr>
-            <td rowspan="3" width="20%"><img height ="150px" width = "130px" src="https://raw.githubusercontent.com/wiki/MISO4204-201620/Viagging/Images/Carlos.PNG"></td>
+            <td rowspan="3" width="25%"><img height ="150px" width = "130px" src="https://raw.githubusercontent.com/wiki/MISO4204-201620/Viagging/Images/Carlos.PNG"></td>
             <td width="60%"><strong>Carlos Fernando Ruiz</strong></td>
-            <td width="20%">monardo12</td>
+            <td width="15%">monardo12</td>
         </tr>
         <tr>
             <td colspan="2">Líder de Activos</td>
@@ -85,9 +85,9 @@
 <table width="100%" border="1">
     <tbody>  
         <tr>
-            <td rowspan="3" width="20%">Img</td>
+            <td rowspan="3" width="25%">Img</td>
             <td width="60%;"><strong>Jose Armando Rivera</strong></td>
-            <td width="20%;">joserivera1990</td>
+            <td width="15%;">joserivera1990</td>
         </tr>
         <tr>
             <td colspan="2">Líder de Productos</td>
