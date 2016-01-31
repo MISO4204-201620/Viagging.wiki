@@ -15,10 +15,10 @@
             <td>yadianalaiton</td>
         </tr>
         <tr>
-            <td colspan="3">Líder del grupo</td>
+            <td colspan="2">Líder del grupo</td>
         </tr>
         <tr>
-            <td colspan="3">Conducir el grupo y se asegura de que todos los integrantes reportan sus
+            <td colspan="2">Conducir el grupo y se asegura de que todos los integrantes reportan sus
 datos de actividades en el sitio web y terminan su trabajo como se planeó.
 Dar soporte y guía al grupo en la tareas de planeación y seguimiento del
 proyecto. Asegurar que todos tienen una visión clara de los objetivos del
@@ -44,10 +44,10 @@ dedicada en el proyecto
             <td width="10%;">karenvega</td>
         </tr>
         <tr>
-            <td colspan="3">Líder de Arquitectura</td>
+            <td colspan="2">Líder de Arquitectura</td>
         </tr>
         <tr>
-            <td colspan="3">
+            <td colspan="2">
             Liderar y guiar el grupo en la definición, diseño, desarrollo de la arquitectura de la línea de producto.    Liderar la verificación y validación de los requerimientos de variabilidad de la línea contra la arquitectura. Guiar y facilitar la construcción de las vistas estructurales de la arquitectura y su relación con el modelo de variabilidad.
            <br>
            <strong>Responsabilidades:</strong>
@@ -70,15 +70,19 @@ dedicada en el proyecto
             <td>monardo12</td>
         </tr>
         <tr>
-            <td colspan="3">Líder de desarrollo de activos</td>
+            <td colspan="2">Líder de desarrollo de activos</td>
         </tr>
         <tr>
-            <td colspan="3">Liderar la construcción (diseño e implementación) de
+            <td colspan="2">Liderar la construcción (diseño e implementación) de
 los artefactos de la línea en la ingeniería del dominio.
-Sus metas son:
+<br>
+<strong>Sus metas son</strong>:
+<br>
 1. Velar por la calidad de los activos de la línea
+<br>
 2. Definir los esquemas de pruebas de los activos
 individuales
+<br>
 3. Utilizar las habilidades y capacidades de los
 integrantes del grupo en la participación de estas
 actividades</td>
@@ -94,15 +98,18 @@ actividades</td>
             <td>joserivera1990</td>
         </tr>
         <tr>
-            <td colspan="3">Líder del desarrollo del producto</td>
+            <td colspan="2">Líder del desarrollo del producto</td>
         </tr>
         <tr>
-            <td colspan="3">Liderar el proceso de definición, configuración y derivación
+            <td colspan="2">Liderar el proceso de definición, configuración y derivación
 de un producto concreto construido a partir de los activos
 de la línea.
-Sus metas son:
+<br>
+<strong>Sus metas son</strong>:
 1. Velar por la máxima reutilización de artefactos de la línea
+<br>
 2. Identificar problemas con la reutilización de los artefactos
+<br>
 3. Dar retroalimentación sobre modificaciones y/o creación
 de nuevos activos.
 </td>
