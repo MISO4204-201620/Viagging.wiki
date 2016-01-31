@@ -7,7 +7,7 @@
 ***
 <strong>INTEGRANTES</strong>
 
-<table width="90%" border="1">
+<table width="100%" border="1">
     <tbody>  
         <tr>
             <td width="30%;" rowspan="3" width="30%;">Img</td>
@@ -36,9 +36,9 @@ dedicada en el proyecto
     </tbody>
 </table>
 
-<table width="90%" border="1">
-    <tbody width="70%">  
-        <tr width="80%;">
+<table width="100%" border="1">
+    <tbody>  
+        <tr>
             <td rowspan="3" width="30%;">[[Images/9483_10205836747373446_340282927680015957_n.jpg]]</td>
             <td width="50%;"><strong>Karen Vega Riaño</strong></td>
             <td width="20%;">karenvega</td>
@@ -62,7 +62,7 @@ dedicada en el proyecto
         </tr>
     </tbody>
 </table>
-<table border="1">
+<table width="100%" border="1">
     <tbody>  
         <tr>
             <td rowspan="3" width="30%;">Img</td>
@@ -90,7 +90,7 @@ actividades</td>
     </tbody>
 </table>
 
-<table border="1">
+<table width="100%" border="1">
     <tbody>  
         <tr>
             <td rowspan="3" width="30%;">Img</td>
