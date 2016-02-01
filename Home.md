@@ -91,13 +91,13 @@
         <tr>
             <td colspan="2">Líder de Productos</td>
         </tr>
-        <tr>
-            <td colspan="2">Liderar el proceso de definición, configuración y derivación
+         <tr>
+            <td colspan="2">Ingeniero de sistemas con capacidad de analisis y liderazgo, poseo conocimientos en lenguajes como JAVA y PHP, experiencia en el desarrollo de aplicaciónes web con distintas tecnologias: JSP, Spring, JQUERY, JSF entre otras, manejo de bases de datos relacionales y no relacionales. 
+<br>
+<strong>Responsabilidades</strong>:
+1. Liderar el proceso de definición, configuración y derivación
 de un producto concreto construido a partir de los activos
 de la línea.
-<br>
-<strong>Sus metas son</strong>:
-1. Velar por la máxima reutilización de artefactos de la línea
 <br>
 2. Identificar problemas con la reutilización de los artefactos
 <br>
@@ -111,6 +111,5 @@ de nuevos activos.
 <strong>Metodología de Desarrollo</strong>
 
 Se trabajará con metodología ágil de tipo scrum con sprints cada 2 semanas
-
 
 
