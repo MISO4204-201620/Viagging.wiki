@@ -84,7 +84,7 @@
 <table width="100%" border="1">
     <tbody>  
         <tr>
-            <td rowspan="3" width="25%"><img src="https://raw.githubusercontent.com/wiki/MISO4204-201620/Viagging/Images/joserivera.JPG"></td>
+            <td rowspan="3" width="25%"><img src="https://raw.githubusercontent.com/wiki/MISO4204-201620/Viagging/Images/jose.jpg"></td>
             <td width="60%;"><strong>Jose Armando Rivera</strong></td>
             <td width="15%;"><a href="https://github.com/joserivera1990">joserivera1990</a></td>
         </tr>
