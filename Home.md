@@ -42,7 +42,7 @@
         </tr>
         <tr>
             <td colspan="2">
-            Liderar y guiar el grupo en la definición, diseño, desarrollo de la arquitectura de la línea de producto.    Liderar la verificación y validación de los requerimientos de variabilidad de la línea contra la arquitectura. Guiar y facilitar la construcción de las vistas estructurales de la arquitectura y su relación con el modelo de variabilidad.
+            Ingeniera de sistemas con experiencia en desarrollo de software con tecnologías como Java, J2EE, Spring, HTML, CSS, JavaScript, JQuery y AngularJS. He participado en la construcción de productos aplicando marcos de trabajo como RUP, SCRUM y Kanban (aprendiendo). Me considero una persona con buena capacidad de análisis y apasionada por la programación
            <br>
            <strong>Responsabilidades</strong>
            <br>
