@@ -33,7 +33,7 @@
 <table width="100%" border="1">
     <tbody>  
         <tr>
-            <td rowspan="3" width="25%"><img src="https://raw.githubusercontent.com/wiki/MISO4204-201620/Viagging/Images/9483_10205836747373446_340282927680015957_n.jpg"></td>
+            <td rowspan="3" width="25%"><img src="https://raw.githubusercontent.com/wiki/MISO4204-201620/Viagging/Images/karen.jpg"></td>
             <td width="60%"><strong>Karen Vega Riaño</strong></td>
             <td width="15%"><a href="https://github.com/karenvega">karenvega</a></td>
         </tr>
@@ -84,7 +84,7 @@
 <table width="100%" border="1">
     <tbody>  
         <tr>
-            <td rowspan="3" width="25%">Img</td>
+            <td rowspan="3" width="25%"><img src="https://raw.githubusercontent.com/wiki/MISO4204-201620/Viagging/Images/jose.JPG"></td>
             <td width="60%;"><strong>Jose Armando Rivera</strong></td>
             <td width="15%;"><a href="https://github.com/joserivera1990">joserivera1990</a></td>
         </tr>
@@ -112,4 +112,3 @@ de nuevos activos.
 <strong>Metodología de Desarrollo</strong>
 
 Se trabajará con metodología ágil de tipo scrum con sprints cada 2 semanas
-
