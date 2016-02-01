@@ -94,7 +94,8 @@
          <tr>
             <td colspan="2">Ingeniero de sistemas con capacidad de analisis y liderazgo, poseo conocimientos en lenguajes como JAVA y PHP, experiencia en el desarrollo de aplicaciónes web con distintas tecnologias: JSP, Spring, JQUERY, JSF entre otras, manejo de bases de datos relacionales y no relacionales. 
 <br>
-<strong>Responsabilidades</strong>:
+<strong>Responsabilidades</strong>
+<br>
 1. Liderar el proceso de definición, configuración y derivación
 de un producto concreto construido a partir de los activos
 de la línea.
@@ -111,5 +112,4 @@ de nuevos activos.
 <strong>Metodología de Desarrollo</strong>
 
 Se trabajará con metodología ágil de tipo scrum con sprints cada 2 semanas
-
 
