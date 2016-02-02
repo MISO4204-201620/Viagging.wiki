@@ -29,9 +29,13 @@
 
 <strong>Calendario de Actividades</strong>
 
-<img height="317px" width="754px" src="https://raw.githubusercontent.com/wiki/MISO4204-201620/Viagging/Images/CronogramaActividades.png">
+<img height="452px" width="976px" src="https://raw.githubusercontent.com/wiki/MISO4204-201620/Viagging/Images/CronogramaActividades.png">
 
 
 <strong>Metodología de Desarrollo</strong>
 
 Se trabajará con metodología ágil de tipo scrum con sprints cada 2 semanas
+
+<strong>Canvas</strong>
+
+<img align="center" height="998px" width="644px" src="https://raw.githubusercontent.com/wiki/MISO4204-201620/Viagging/Images/Canvas.png">
