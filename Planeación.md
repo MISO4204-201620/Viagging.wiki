@@ -42,4 +42,4 @@ Se trabajará con metodología ágil de tipo scrum con sprints cada 2 semanas
 
 <strong>Presentación</strong>
 
-<a align="center" height="998px" width="644px" href="https://raw.githubusercontent.com/wiki/MISO4204-201620/Viagging/Images/presentacion.pdf">Presentación Viagging</a>
+<a align="center" height="998px" width="644px" href="https://docs.google.com/presentation/d/14SymY0LD-EN3wWNd6XpQ-rvMV2t4gQATRsM4aMktlN4/edit#slide=id.p3">Presentación Viagging</a>
