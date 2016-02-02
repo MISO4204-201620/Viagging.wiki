@@ -108,7 +108,3 @@ de nuevos activos.
         </tr>
     </tbody>
 </table>
-
-<strong>Metodología de Desarrollo</strong>
-
-Se trabajará con metodología ágil de tipo scrum con sprints cada 2 semanas
