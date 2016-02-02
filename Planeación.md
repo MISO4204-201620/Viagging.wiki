@@ -6,9 +6,9 @@
             <td><strong>XtremeTouring</strong></td>
         </tr>
         <tr>
-            <td>Aplicación web y móvil para la compra y venta de planes turísticos extremos. A través de la aplicación los usuarios podrán encontrar planes turísticos a paisajes extremos, a menudo con climas difíciles en los que podrán participar en actividades de aventura como escalada, parapente, bungee jumping y rafting. Además proveedores de estos servicios podrán publicar y configurar paquetes de planes con diferentes actividades que los usuarios podrán escoger.
+            <td widht="60%">Aplicación web y móvil para la compra y venta de planes turísticos extremos. A través de la aplicación los usuarios podrán encontrar planes turísticos a paisajes extremos, a menudo con climas difíciles en los que podrán participar en actividades de aventura como escalada, parapente, bungee jumping y rafting. Además proveedores de estos servicios podrán publicar y configurar paquetes de planes con diferentes actividades que los usuarios podrán escoger.
 </td>
-<td>[[Images/Bungee_Jumping.jpeg]]</td>
+<td width="40%">[[Images/Bungee_Jumping.jpeg]]</td>
         </tr>
         <tr>
             <td><strong>WalkingTours</strong></td>
