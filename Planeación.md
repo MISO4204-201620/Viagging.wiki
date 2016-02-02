@@ -8,21 +8,21 @@
         <tr>
             <td>Aplicación web y móvil para la compra y venta de planes turísticos extremos. A través de la aplicación los usuarios podrán encontrar planes turísticos a paisajes extremos, a menudo con climas difíciles en los que podrán participar en actividades de aventura como escalada, parapente, bungee jumping y rafting. Además proveedores de estos servicios podrán publicar y configurar paquetes de planes con diferentes actividades que los usuarios podrán escoger.
 </td>
-<td>
-
-</td>
+<td>[[Images/Bungee_Jumping.jpeg]]</td>
         </tr>
         <tr>
             <td><strong>WalkingTours</strong></td>
         </tr>
         <tr>
 <td>Aplicación web y móvil para los amantes del senderismo. Permitirá a los usuarios encontrar sitios turísticos en los que podrán realizar caminatas ecológicas, así como leer comentarios de las experiencias de otros usuarios. Podrán ponerse en contacto con grupos de aficionados a las caminatas rurales y suscribirse a eventos.</td>
+<td>[[Images/walking_tours.png]]</td>
     </tr>
 <tr>
             <td><strong>Trekking</strong></td>
         </tr>
         <tr>
 <td>Aplicación móvil para los aficionados a las caminatas ecológicas. Permite calcular rutas rurales y compartirlas a través de redes sociales, además la aplicación realizará recomendaciones de sitios de interés, así como restaurantes, alojamientos y puntos de descanso.</td>
+<td>[[Images/trekking.png]]</td>
     </tr>
     </tbody>
 </table>
