@@ -26,3 +26,7 @@
     </tr>
     </tbody>
 </table>
+
+<strong>Calendario de Actividades</strong>
+
+<img heihgt="317px" width="754px" src="https://raw.githubusercontent.com/wiki/MISO4204-201620/Viagging/Images/CronogramaActividades.png">
