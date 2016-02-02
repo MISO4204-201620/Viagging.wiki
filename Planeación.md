@@ -22,11 +22,11 @@
         </tr>
         <tr>
 <td>Aplicación móvil para los aficionados a las caminatas ecológicas. Permite calcular rutas rurales y compartirlas a través de redes sociales, además la aplicación realizará recomendaciones de sitios de interés, así como restaurantes, alojamientos y puntos de descanso.</td>
-<td>[[Images/trekking.png]]</td>
+<td><img height="262px" width="200px" src="https://raw.githubusercontent.com/wiki/MISO4204-201620/Viagging/Images/trekking.png"></td>
     </tr>
     </tbody>
 </table>
 
 <strong>Calendario de Actividades</strong>
 
-<img heihgt="317px" width="754px" src="https://raw.githubusercontent.com/wiki/MISO4204-201620/Viagging/Images/CronogramaActividades.png">
+<img height="317px" width="754px" src="https://raw.githubusercontent.com/wiki/MISO4204-201620/Viagging/Images/CronogramaActividades.png">
