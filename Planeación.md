@@ -27,6 +27,28 @@
     </tbody>
 </table>
 
+###Nuevos componentes
+
+<table width="100%" border="1">
+    <tbody>  
+        <tr>
+            <td colspan="2"><strong>FAQ</strong></td> 
+        </tr>
+        <tr>
+            <td>Aplicación web y móvil para la compra y venta de planes turísticos extremos. A través de la aplicación los usuarios podrán encontrar planes turísticos a paisajes extremos, a menudo con climas difíciles en los que podrán participar en actividades de aventura como escalada, parapente, bungee jumping y rafting. Además proveedores de estos servicios podrán publicar y configurar paquetes de planes con diferentes actividades que los usuarios podrán escoger.
+</td>
+<td>[[Images/Bungee_Jumping.jpeg]]</td>
+        </tr>
+<tr>
+            <td colspan="2"><strong>PQRS</strong></td>
+        </tr>
+        <tr>
+<td>Aplicación móvil para los aficionados a las caminatas ecológicas. Permite calcular rutas rurales y compartirlas a través de redes sociales, además la aplicación realizará recomendaciones de sitios de interés, así como restaurantes, alojamientos y puntos de descanso.</td>
+<td><img height="262px" width="200px" src="https://raw.githubusercontent.com/wiki/MISO4204-201620/Viagging/Images/trekking.png"></td>
+    </tr>
+    </tbody>
+</table>
+
 <strong>Calendario de Actividades</strong>
 
 <img height="324px" width="700px" src="https://raw.githubusercontent.com/wiki/MISO4204-201620/Viagging/Images/CronogramaActividades.png">
