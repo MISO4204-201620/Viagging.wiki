@@ -1,7 +1,12 @@
+<br></br>
 [[Images/Diagramas/gestion_usuarios.png]]
-
+[[Images/Diagramas/gestion_usuarios_especificacion.PNG]]
+<br></br><br></br>
 [[Images/Diagramas/gestion_servicios.png]]
-
+[[Images/Diagramas/gestion_servicios_especificacion.PNG]]
+<br></br><br></br>
 [[Images/Diagramas/gestion_compras.png]]
-
+[[Images/Diagramas/gestion_compras_especificacion.PNG]]
+<br></br><br></br>
 [[Images/Diagramas/gestion_mensajes.png]]
+[[Images/Diagramas/gestion_mensajes_especificacion.PNG]]
