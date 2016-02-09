@@ -1,3 +1,3 @@
-**Introducción**
-[[Home]]
-[[Planeación]]
+**Introducción**      
+[[Home]]        
+[[Planeación]]     
