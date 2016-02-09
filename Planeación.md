@@ -48,20 +48,18 @@
     </tr>
     </tbody>
 </table>
-
-<strong>Calendario de Actividades</strong>
+###Calendario de Actividades
 
 <img height="324px" width="700px" src="https://raw.githubusercontent.com/wiki/MISO4204-201620/Viagging/Images/CronogramaActividades.png">
 
-
-<strong>Metodología de Desarrollo</strong>
+###Metodología de Desarrollo
 
 Se trabajará con metodología ágil de tipo scrum con sprints cada 2 semanas
 
-<strong>Canvas</strong>
+###Business Model Canvas
 
 <img align="center" height="998px" width="644px" src="https://raw.githubusercontent.com/wiki/MISO4204-201620/Viagging/Images/Canvas.png">
 
-<strong>Presentación</strong>
+###Presentación
 
 <a target="_blank" align="center" height="998px" width="644px" href="https://docs.google.com/presentation/d/14SymY0LD-EN3wWNd6XpQ-rvMV2t4gQATRsM4aMktlN4/present?slide=id.p3">Presentación Viagging</a>
