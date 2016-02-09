@@ -1,3 +1,3 @@
 **Introducción**      
-[[Home]]        
+[[Equipo]]        
 [[Planeación]]     
