@@ -1,3 +1,7 @@
 **Introducción**      
 [[Equipo]]        
-[[Planeación]]     
+[[Planeación]]
+
+**Diagramas**
+[[Diagrama de Clases]]
+[[Diagramas de Casos de Uso]]
