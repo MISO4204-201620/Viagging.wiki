@@ -2,7 +2,7 @@
 
 <div>[[Images/LOGO.png]]</div>
 
-<strong>Equipo de Trabajo:</strong>
+###Equipo de Trabajo:
 
 <table width="100%" border="1">
     <tbody>  
