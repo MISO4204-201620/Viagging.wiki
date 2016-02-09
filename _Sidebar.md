@@ -1,5 +1,5 @@
 **Introducción**      
-[[Equipo]]        
+[[Home]]        
 [[Planeación]]
 
 **Diagramas**
