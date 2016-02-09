@@ -1,1 +1,1 @@
-.
+[[Images/Diagramas/ClassDiagramViagging.PNG]]
