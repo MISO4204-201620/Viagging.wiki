@@ -3,5 +3,5 @@
 [[Planeación]]
 
 **Diagramas**     
-[[Diagrama de Clases]]
+[[Diagrama de Clases]]     
 [[Diagramas de Casos de Uso]]
