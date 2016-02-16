@@ -27,27 +27,27 @@
     </tbody>
 </table>
 
--###Nuevos componentes
--
--<table width="100%" border="1">
--    <tbody>  
--        <tr>
--            <td colspan="2"><strong>FAQ</strong></td> 
--        </tr>
--        <tr>
--            <td>Entendiendo la dificultad que en ocasiones presentamos como usuarios para interactuar con los diferentes sistemas, buscamos ofrecer a los usuarios un espacio en el que puedan encontrar respuestas a preguntas como ¿Puedo hacer reservaciones? ¿Podría pagar con tarjeta débito o consignando a una cuenta? ¿Cómo puedo conectarme con un proveedor de servicio?, para esto ofrecemos la sección de preguntas frecuentes.
--</td>
--<td><img src="http://www.esetunjuelito.gov.co/sitio/images/blogPAI/preguntas-frecuentes-alergias-malaga1.jpg"</td>
--        </tr>
--<tr>
--            <td colspan="2"><strong>PQRS</strong></td>
--        </tr>
--        <tr>
--<td>Buscamos ofrecerle al cliente la mejor experiencia de servicio, que se sienta cómodo y no le genere desconfianza. Con este principio pretendemos crear un canal de servicio oficial para que los usuarios puedan radicar sus peticiones, quejas, reclamos y sugerencias, y que dichas sean enviadas a los administradores de la aplicación (o a quien se prefiera) y se le de una plazo al cliente para asegurarle una respuesta.</td>
--<td><img src="http://sintranordessa.com/home/inicio/imagenes/otros/peticiones.jpg"</td>
--    </tr>
--    </tbody>
--</table>
+###Nuevos componentes
+
+<table width="100%" border="1">
+    <tbody>  
+        <tr>
+            <td colspan="2"><strong>FAQ</strong></td> 
+        </tr>
+        <tr>
+            <td>Entendiendo la dificultad que en ocasiones presentamos como usuarios para interactuar con los diferentes sistemas, buscamos ofrecer a los usuarios un espacio en el que puedan encontrar respuestas a preguntas como ¿Puedo hacer reservaciones? ¿Podría pagar con tarjeta débito o consignando a una cuenta? ¿Cómo puedo conectarme con un proveedor de servicio?, para esto ofrecemos la sección de preguntas frecuentes.
+</td>
+<td><img src="http://www.esetunjuelito.gov.co/sitio/images/blogPAI/preguntas-frecuentes-alergias-malaga1.jpg"</td>
+        </tr>
+<tr>
+            <td colspan="2"><strong>PQRS</strong></td>
+        </tr>
+        <tr>
+<td>Buscamos ofrecerle al cliente la mejor experiencia de servicio, que se sienta cómodo y no le genere desconfianza. Con este principio pretendemos crear un canal de servicio oficial para que los usuarios puedan radicar sus peticiones, quejas, reclamos y sugerencias, y que dichas sean enviadas a los administradores de la aplicación (o a quien se prefiera) y se le de una plazo al cliente para asegurarle una respuesta.</td>
+<td><img src="http://sintranordessa.com/home/inicio/imagenes/otros/peticiones.jpg"</td>
+    </tr>
+    </tbody>
+</table>
 
 ###Calendario de Actividades
 
