@@ -4,6 +4,6 @@
 
 **Diagramas**     
 [[Diagrama de Clases]]     
-[[Diagramas de Casos de Uso]]
+[[Diagrama de Casos de Uso]]
 [[Diagrama de Componentes]]
 [[Diagrama de Despliegue]]
