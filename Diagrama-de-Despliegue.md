@@ -1,1 +1,1 @@
-Diagrama de Despliegue
+[[/Images/Diagramas/Despliegue/Despliegue.png]]
