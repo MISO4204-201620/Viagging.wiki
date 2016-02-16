@@ -2,7 +2,7 @@
 [[Home]]        
 [[Planeación]]
 
-**Diagramas**     
+**Entregables**     
 [[Diagrama de Clases]]     
 [[Diagramas de Casos de Uso]]
 [[Diagrama de Componentes]]
