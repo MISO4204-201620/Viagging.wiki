@@ -2,8 +2,8 @@ Diagrama de variabilidad
 
 [[Images/Diagramas/variabilidad.png]]
 
-<table width="80%" border="1">
-    <tbody>  
+<table width="50%" border="1">
+     
         <tr>
             <td><strong>Factor de variabilidad</strong></td> 
         </tr>
@@ -22,5 +22,5 @@ Diagrama de variabilidad
         <tr>
            <td>133056 > 0</td>
         </tr>
-    </tbody>
+  
 </table>
