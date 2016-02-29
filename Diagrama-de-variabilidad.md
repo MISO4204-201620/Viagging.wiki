@@ -2,7 +2,7 @@ Diagrama de variabilidad
 
 [[Images/Diagramas/variabilidad.png]]
 
-<table width="100%" border="1">
+<table width="80%" border="1">
     <tbody>  
         <tr>
             <td><strong>Factor de variabilidad</strong></td> 
