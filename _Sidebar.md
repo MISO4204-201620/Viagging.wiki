@@ -8,3 +8,4 @@
 [[Diagrama de Componentes]]
 [[Diagrama de Despliegue]]     
 [[Matriz de Subsistemas]]
+[[Diagrama de variabilidad]]
