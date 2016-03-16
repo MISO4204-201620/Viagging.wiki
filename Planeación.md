@@ -60,3 +60,6 @@ Se trabajará con metodología ágil de tipo scrum con sprints cada 2 semanas
 ###Business Model Canvas
 
 <img align="center" height="998px" width="644px" src="https://raw.githubusercontent.com/wiki/MISO4204-201620/Viagging/Images/Canvas.png">
+
+###Presentación
+<a href="https://docs.google.com/presentation/d/14SymY0LD-EN3wWNd6XpQ-rvMV2t4gQATRsM4aMktlN4/present?slide=id.p3">Presentación</a>
